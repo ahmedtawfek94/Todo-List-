@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Open Sans', sans-serif;
+    background: linear-gradient(120deg, #3ec0b4, #d748f9);
+    min-height: 100vh;
+}
+header {
+    font-size: 2.5rem;
+    min-height: 15vh; 
+    color: white;
+}
+form {
+    min-height: 15vh;
+}
+form input, form  button {
+    border: none;
+    font-size: 1.5rem;
+    padding: 0.4rem;
+    background: #fff;
+}
+form button {
+    color: #d748f9;
+    transition: all  .3s ease;
+    -webkit-transition: all  .3s ease;
+    -moz-transition: all  .3s ease;
+    -ms-transition: all  .3s ease;
+    -o-transition: all  .3s ease;
+}
+form button:hover{
+    cursor: pointer;
+    background: #d748f9;
+    color: #fff;
+}
+.todo-list {
+    min-width: 20%;
+}
+.todo {
+    display: flex;
+    background: #fff;
+    align-items: center;
+    font-size: 1rem;
+    margin: 0.5rem;
+    transition: all 0.5s ease;
+    -webkit-transition: all 0.5s ease;
+    -moz-transition: all 0.5s ease;
+    -ms-transition: all 0.5s ease;
+    -o-transition: all 0.5s ease;
+}
+.todo-item{
+    flex: 1;
+    padding: 0 0.5rem;
+}
+.complete-btn,.trash-btn {
+    cursor: pointer;
+    background-color: #940d57;
+    color: white;
+    border: none;
+    padding: 0.5rem;
+    font-size: 0.9rem;
+}
+.complete-btn {
+    background: #3ec0b4;
+}
+.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+.fall {
+    transform: translateY(8rem) rotateZ(20deg);
+    -webkit-transform: translateY(8rem) rotateZ(20deg);
+    -moz-transform: translateY(8rem) rotateZ(20deg);
+    -ms-transform: translateY(8rem) rotateZ(20deg);
+    -o-transform: translateY(8rem) rotateZ(20deg);
+    opacity: 0;
+}
+.fa-check,.fa-trash {
+    pointer-events: none;
+}
